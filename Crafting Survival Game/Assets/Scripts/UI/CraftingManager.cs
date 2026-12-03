@@ -4,7 +4,7 @@ using UnityEngine.InputSystem;
 
 public class CraftingManager : MonoBehaviour
 {
-    private InventoryManager1 playerInventory;
+    private InventoryManager playerInventory;
     
     [SerializeField]
     private List<_recipeSO> craftingRecipes; //Voor debug totdat we bijv een recipe uit een buttonclick meekrijgen
@@ -12,7 +12,7 @@ public class CraftingManager : MonoBehaviour
     void Awake()
     {
         //Dirty way to get the player's inventory. Eventually research a better way to do this.
-        playerInventory = GameObject.Find("Inventory").GetComponent<InventoryManager1>();
+        playerInventory = GameObject.Find("Inventory").GetComponent<InventoryManager>();
     }
 
     private void Update()

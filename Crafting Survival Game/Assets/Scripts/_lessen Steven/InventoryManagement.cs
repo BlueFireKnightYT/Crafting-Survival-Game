@@ -1,6 +1,4 @@
-using System;
 using System.Collections.Generic;
-using Unity.VisualScripting;
 using UnityEngine;
 
 public class InventoryManagement : MonoBehaviour
@@ -23,7 +21,10 @@ public class InventoryManagement : MonoBehaviour
 
     public bool CanAddItem(ItemSO item, int amount = 1)
     {
-        //loop door de dictionary en kijk of item er al in zit. zo ja checkt die de stack size. als die minder is dan de max, word die toegevoegd. zo niet word die niet toegevoegd
+        //loop door de dictionary en kijk of item er al in zit.
+        //zo ja checkt die de stack size.
+        //als die minder is dan de max, word die toegevoegd.
+        //zo niet word die niet toegevoegd
 
         if (inventory.ContainsKey(item))
         {

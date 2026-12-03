@@ -1,10 +1,7 @@
 using System.Collections.Generic;
-using System.Linq;
-using Unity.VisualScripting;
 using UnityEngine;
-using UnityEngine.InputSystem;
 
-public class InventoryManager1 : MonoBehaviour
+public class InventoryManager : MonoBehaviour
 {
     //Uitbreiding op dit script zal mogelijk zijn om het stackable te maken, een limiet te stellen aan de hoeveelheid items die de speler op kan pakken
 
