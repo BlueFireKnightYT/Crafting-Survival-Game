@@ -160,7 +160,7 @@ Material:
     - _EmissionColor: {r: 0.60294116, g: 0.13722111, b: 0, a: 0}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
---- !u!114 &762998359597067452
+--- !u!114 &2799551296297656059
 MonoBehaviour:
   m_ObjectHideFlags: 11
   m_CorrespondingSourceObject: {fileID: 0}
