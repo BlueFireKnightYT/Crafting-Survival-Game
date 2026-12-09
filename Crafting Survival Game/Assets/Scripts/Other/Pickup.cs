@@ -9,7 +9,8 @@ public class Pickup : MonoBehaviour
     public GameObject cam;
     private ItemSO itemSo;
 
-    [Header("Raycast")] RaycastHit hit;
+    [Header("Raycast")] 
+    RaycastHit hit;
     public float pickupDistance;
     public LayerMask pickupLayer;
 
@@ -32,6 +33,7 @@ public class Pickup : MonoBehaviour
             //raycast checks hit object for the Pickup tag
             if (hasHit)
             {
+                itemSo = hit.transform.GetComponent<ItemSO>();
                 inventoryManager.AddItem(itemSo, amount);
                 Destroy(hit.transform.gameObject);
             }
