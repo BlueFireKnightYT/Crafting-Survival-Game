@@ -10,7 +10,9 @@ public class InventoryManager : MonoBehaviour
     //Wordt nu gevuld vanuit InventoryUI
     public int maxSlots = 20;
 
-    private Dictionary<ItemSO, int> inventory = new Dictionary<ItemSO, int>();
+    [SerializeField] private Dictionary<ItemSO, int> inventory = new Dictionary<ItemSO, int>();
+
+    public IReadOnlyDictionary<ItemSO, int> Inventory => inventory;
 
     public bool RemoveItem(ItemSO item, int amount = 1)
     {

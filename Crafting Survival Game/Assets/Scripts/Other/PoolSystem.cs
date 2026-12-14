@@ -20,6 +20,7 @@ public class PoolSystem : MonoBehaviour
         else
             Destroy(this.gameObject);
     }
+    
     private void Start()
     {
         //loop through every key with foreach

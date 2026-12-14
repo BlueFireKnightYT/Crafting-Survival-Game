@@ -16,4 +16,4 @@ MonoBehaviour:
   maxAmountToCarry: 64
   itemType: 0
   sprite: {fileID: 0}
-  prefab: {fileID: 0}
+  prefab: {fileID: 4721544221958054955, guid: 5f7c513aface69778b9a8ccf08c1e660, type: 3}

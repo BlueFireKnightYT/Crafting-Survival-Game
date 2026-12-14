@@ -2,11 +2,12 @@ using Unity.VisualScripting;
 using UnityEditor.Build.Content;
 using UnityEngine;
 using UnityEngine.InputSystem;
-
 public class Pickup : MonoBehaviour
 {
     [Header("Components")] 
     public GameObject cam;
+
+    private ItemSoHolder holder;
     private ItemSO itemSo;
 
     [Header("Raycast")] 
@@ -17,6 +18,7 @@ public class Pickup : MonoBehaviour
     [Header("Values")] 
     public int amount = 1;
     InventoryManager inventoryManager;
+    private PoolSystem pool = PoolSystem.poolSystem;
 
     private void Start()
     {
@@ -33,9 +35,11 @@ public class Pickup : MonoBehaviour
             //raycast checks hit object for the Pickup tag
             if (hasHit)
             {
-                itemSo = hit.transform.GetComponent<ItemSO>();
+                holder = hit.transform.GetComponent<ItemSoHolder>();
+                itemSo = holder.itemSo;
+                
                 inventoryManager.AddItem(itemSo, amount);
-                Destroy(hit.transform.gameObject);
+                pool.ReturnToPool(hit.transform.gameObject);
             }
         }
     }
